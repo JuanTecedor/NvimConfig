@@ -2,13 +2,13 @@
 
 ## Installation (Ubuntu)
 
-### Install Neovim 0.12.4
+### Install Neovim 0.12.5
 
 I recommend building Neovim from source, as the one in the Ubuntu repo is quite old:
 
 ```
 sudo apt-get install ninja-build gettext cmake unzip curl
-git clone --depth 1 --branch v0.12.4 https://github.com/neovim/neovim
+git clone --depth 1 --branch v0.12.5 https://github.com/neovim/neovim
 cd neovim
 make CMAKE_BUILD_TYPE=RelWithDebInfo
 sudo make install
