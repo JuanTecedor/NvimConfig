@@ -1,7 +1,7 @@
 return {
 	"nvim-treesitter/nvim-treesitter",
 	build = ":TSUpdate",
-	config = function()
+	main = function()
 		local configs = require("nvim-treesitter.config")
 
 		configs.setup({
